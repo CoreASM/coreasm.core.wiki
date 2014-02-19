@@ -14,4 +14,4 @@
 **About CoreASM**
 - [[FAQ]]
 - [[The CoreASM Team | Team Contact License]]
-- [[Licence | Team Contact License ]]
+- [[Licence | Team Contact License]]
