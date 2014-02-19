@@ -8,7 +8,7 @@
 
 **For Developers**
 - [Documentation](Documentation)
-- [CoreASM Development][Development Environment]
+- [CoreASM Development](wiki/Development Environment)
 - [Issue Tracker](../../coreasm.core/issues)
 
 **About CoreASM**
