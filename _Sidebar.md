@@ -1,5 +1,5 @@
 **CoreASM**
-- [Home](wiki/Home)
+- [[Home]]
 
 **For Users**
 - [Getting Started](wiki/Getting Started)
