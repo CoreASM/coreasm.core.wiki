@@ -1,3 +1,1 @@
-###Frequently Asked Questions###
-
 tbd.
