@@ -12,6 +12,6 @@
 - [Issue Tracker](../../coreasm.core/issues)
 
 **About CoreASM**
-- [[FAQ]]
+- [[FAQ | Frequently Asked Questions]]
 - [[The CoreASM Team | Team Contact License]]
 - [[Licence | Team Contact License]]
