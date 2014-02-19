@@ -1,0 +1,50 @@
+###Contact###
+if you have any question please leave a
+
+###The CoreASM Team###
+
+* > Roozbeh Farahbod, Researcher<br/>
+>	Decision Support Systems Section, Defence R&D Canada<br/>
+>	<http://roozbeh.ca>
+
+* > Vincenzo Gervasi, Assistant Professor<br/>
+>   Computer Science Department, University of Pisa, Italy<br/>
+>   <http://circe.di.unipi.it/~gervasi/main/>
+
+* > Uwe Glässer, Associate Professor<br/>
+>   School of Computing Science, Simon Fraser University, Canada<br/>
+>   <http://www.cs.sfu.ca/~glaesser>
+
+* > Piper Jackson, M.Sc. Student<br/>
+>   School of Computing Science, Simon Fraser University, Canada
+
+* > George Ma, M.Sc. Graduate<br/>
+>   School of Computing Science, Simon Fraser University, Canada
+
+* > Mashaal Memon, M.Sc. Graduate<br/>
+>   School of Computing Science, Simon Fraser University, Canada
+
+* > Mike-Ming Su, M.Sc. Graduate<br/>
+>   School of Computing Science, Simon Fraser University, Canada
+
+###Affiliates###
+
+* > Antonio Cisternino, Assistant Professor<br/>
+>   Computer Science Department, University of Pisa, Italy<br/>
+>   <http://rotor.di.unipi.it/cisterni>
+
+* > Andreas Prinz, Professor<br/>
+>   Faculty of Engineering and Science, Agder University College, Norway<br/>
+>   <http://osys.grm.hia.no/people/aprinz.htm>
+
+* > Elvinia Riccobene, Associate Professor<br/>
+>   Dipartimento di Matematica e Informatica, DMI, Italy<br/>
+>   <http://www.dmi.unict.it/~elvinia/>
+
+* > Patrizia Scandurra, Ph.D. Student<br/>
+>   Dipartimento di Matematica e Informatica, DMI, Italy<br/>
+>   <http://www.dmi.unict.it/~scandurra/>
+
+###License###
+
+The CoreASM project is an Open Source project licensed under the [http://www.opensource.org/licenses/afl-3.0.php Academic Free License version 3.0].

@@ -1,17 +1,17 @@
 **CoreASM**
-- [Home](Home)
+- [Home](wiki/Home)
 
 **For Users**
-- [Getting Started](Getting Started)
-- [Examples](Examples)
-- [Related Projects](Related Projects)
+- [Getting Started](wiki/Getting Started)
+- [Examples](wiki/Examples)
+- [Related Projects](wiki/Related Projects)
 
 **For Developers**
-- [Documentation](Documentation)
+- [Documentation](wiki/Documentation)
 - [CoreASM Development](wiki/Development Environment)
 - [Issue Tracker](../../coreasm.core/issues)
 
 **About CoreASM**
-- [FAQ](FAQ)
-- [The CoreASM Team](About CoreASM)
-- [Licence](License)
+- [FAQ](wiki/FAQ)
+- [The CoreASM Team](wiki/Team Contact License)
+- [Licence](wiki/License)
