@@ -18,7 +18,7 @@ The Eclipse Marketplace Client offers some more comfort to find and install addi
 1. now, restart Eclipse and continue to set up your environment
 
 #### Install Maven for Eclipse and eGit
-First, visit http://git-scm.com/ and install the current version of git (or use your package manager to install git). Now, inside Eclipse perform the following steps: 
+First, visit http://git-scm.com/ and install the current version of git (or use your package manager to install git). Now, inside Eclipse perform the following steps:
 
 1. start Eclipse and open the "Help"-menu inside Eclipse
 1. select the menu item "Eclipse Marketplace ..."
@@ -52,19 +52,19 @@ Before building you have to make sure that you have installed at least Java Deve
 To build CoreASM you have to perform just two steps:
 
 1. perform a right-click on the project "org.coreasm.parent" and select "Run As" > "Maven install"
-2. press "Alt+F5" to update the all Maven projects (so that referenced libraries, like org.coreasm.engine.jar in org.coreasm.eclipse, are integrated into the project's configuration) 
+2. press "Alt+F5" to update the all Maven projects (so that referenced libraries, like org.coreasm.engine.jar in org.coreasm.eclipse, are integrated into the project's configuration)
 
 For development, we prefer to deactivated the automatic build in the menu "Project" > "Build Automatically". After that, once call "Project" > "clean", then select "Clean all projects" and uncheck "Start a build immediately", before pressing the "OK"-button.
 
 #### Launching CoreASM Eclipse
-To start CoreASM Eclipse 
+To start CoreASM Eclipse
 
 1. right-click on the project "org.coreasm.eclipse" and select "Run As" > "Eclipse Application"
 
 To test, if your CoreASM is running successful, you can either look up the "about"-dialog which should list all the plugins of CoreASM or you can take an sample specification from org.coreasm.eclipse/rsc/sampleSpecs copy ti to a project in inside the new CoreASM Eclipse instance and run or debug the specification. You can find a manual inside the folder org.coreasm.eclipse/rsc/doc.
 
 If you are running large specifications, please edit the run configuration for CoreASM and increase the memory limit. For example the vm-arguments could be changed to/extended by "-XX:MaxPermSize=1024m -Xms256m -Xmx1024m".
- 
+
 ## Code Conventions
 
 ### CheckStyle
