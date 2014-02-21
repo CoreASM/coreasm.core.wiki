@@ -5,8 +5,10 @@ If you have any question, please feel free to contact us by e-mail or leave an e
 
 > Marcel Dausend, Researcher<br/>
 > Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/>
-> [http://uni-ulm.de/en/in/pm](http://www.uni-ulm.de/en/in/pm/staff/dausend.html)   
-&nbsp;   
+> [http://uni-ulm.de/en/in/pm](http://www.uni-ulm.de/en/in/pm/staff/dausend.html)
+
+&nbsp;
+   
 > Roozbeh Farahbod, Researcher<br/>
 > Decision Support Systems Section, Defence R&D Canada<br/>
 > <http://roozbeh.ca>
