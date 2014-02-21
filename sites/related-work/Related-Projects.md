@@ -75,7 +75,7 @@ incorporate functional and non-functional properties into a single
 specification language. Most specifically, the TASM language can specify
 functional behavior, timing behavior, and resource consumption."
 
->   [TASMM Homepage][]
+>   [TASMM Paper][]
 
 ###Xasm: eXtensible Abstract State Machines###
 
@@ -85,6 +85,7 @@ whose semantics is based on a minimal, imperative mathematical machine.
 >   [Xasm on SourceForge][]
 
   [TASMM Homepage]: http://esl.mit.edu/html/tasm.html
+  [TASMM Paper]: http://www.jucs.org/jucs_14_12/the_timed_abstract_state
   [Xasm on SourceForge]: http://sourceforge.net/projects/a-s-m
 
   [Joachim Schmid's Homepage]: http://www.tydo.de/
