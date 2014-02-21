@@ -1,11 +1,11 @@
-###Contact###
-if you have any question please leave a
+###Contact
+If you have any question, please feel free to contact us by e-mail or leave an entry in the project's issue tracker.
 
-###The CoreASM Team###
+###The CoreASM Team
 
 > Marcel Dausend, Researcher<br/>
 > Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/> 
-> [homepage](http://www.uni-ulm.de/en/in/pm/staff/dausend.html)
+> [http://uni-ulm.de/en/in/pm](http://www.uni-ulm.de/en/in/pm/staff/dausend.html)
 
 > Roozbeh Farahbod, Researcher<br/>
 > Decision Support Systems Section, Defence R&D Canada<br/>
@@ -36,16 +36,20 @@ if you have any question please leave a
 
 > Alexander Raschke, Researcher<br/>
 > Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/> 
-> [homepage](http://www.uni-ulm.de/en/in/pm/staff/raschke.html)
+> [http://uni-ulm.de/en/in/pm](http://www.uni-ulm.de/en/in/pm/staff/raschke.html)
 
 > Mike-Ming Su, M.Sc. Graduate<br/>
 > School of Computing Science, Simon Fraser University, Canada
 
-###Affiliates###
+###Affiliates
 
 > Antonio Cisternino, Assistant Professor<br/>
 > Computer Science Department, University of Pisa, Italy<br/>
 > <http://rotor.di.unipi.it/cisterni>
+
+> Helmuth A. Partsch, Professor<br/>
+> Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/> 
+> [http://uni-ulm.de/en/in/pm](http://www.uni-ulm.de/en/in/pm/staff/partsch.html)
 
 > Andreas Prinz, Professor<br/>
 > Faculty of Engineering and Science, Agder University College, Norway<br/>
