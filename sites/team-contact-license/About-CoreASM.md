@@ -2,8 +2,7 @@
 If you have any question, please feel free to contact us by e-mail or leave an entry in the project's issue tracker.
 
 ###The CoreASM Team
-
-> Marcel Dausend, Researcher<br/>
+> Marcel Dausend, Researcher <br/>
 > Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/>
 > [http://uni-ulm.de/en/in/pm](http://www.uni-ulm.de/en/in/pm/staff/dausend.html)
 
