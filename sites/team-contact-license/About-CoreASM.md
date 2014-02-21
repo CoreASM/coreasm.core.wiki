@@ -3,47 +3,61 @@ if you have any question please leave a
 
 ###The CoreASM Team###
 
-* > Roozbeh Farahbod, Researcher<br/>
->	Decision Support Systems Section, Defence R&D Canada<br/>
->	<http://roozbeh.ca>
+> Marcel Dausend, Researcher<br/>
+> Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/> 
+> [homepage](http://www.uni-ulm.de/en/in/pm/staff/dausend.html)
 
-* > Vincenzo Gervasi, Assistant Professor<br/>
->   Computer Science Department, University of Pisa, Italy<br/>
->   <http://circe.di.unipi.it/~gervasi/main/>
+> Roozbeh Farahbod, Researcher<br/>
+> Decision Support Systems Section, Defence R&D Canada<br/>
+> <http://roozbeh.ca>
 
-* > Uwe Glässer, Associate Professor<br/>
->   School of Computing Science, Simon Fraser University, Canada<br/>
->   <http://www.cs.sfu.ca/~glaesser>
+> Vincenzo Gervasi, Assistant Professor<br/>
+> Computer Science Department, University of Pisa, Italy<br/>
+> <http://circe.di.unipi.it/~gervasi/main/>
 
-* > Piper Jackson, M.Sc. Student<br/>
->   School of Computing Science, Simon Fraser University, Canada
+> Uwe Glässer, Associate Professor<br/>
+> School of Computing Science, Simon Fraser University, Canada<br/>
+> <http://www.cs.sfu.ca/~glaesser>
 
-* > George Ma, M.Sc. Graduate<br/>
->   School of Computing Science, Simon Fraser University, Canada
+> Piper Jackson, M.Sc. Student<br/>
+> School of Computing Science, Simon Fraser University, Canada
 
-* > Mashaal Memon, M.Sc. Graduate<br/>
->   School of Computing Science, Simon Fraser University, Canada
+> George Ma, M.Sc. Graduate<br/>
+> School of Computing Science, Simon Fraser University, Canada
 
-* > Mike-Ming Su, M.Sc. Graduate<br/>
->   School of Computing Science, Simon Fraser University, Canada
+> Mashaal Memon, M.Sc. Graduate<br/>
+> School of Computing Science, Simon Fraser University, Canada
+
+> Markus Müller, Dipl.-Inf.<br/>
+> Institute of Software Engineering and Compiler Construction, University of Ulm, Germany 
+
+> Michael Stegmaier, M.Sc. Graduate<br/>
+> Institute of Software Engineering and Compiler Construction, University of Ulm, Germany 
+
+> Alexander Raschke, Researcher<br/>
+> Institute of Software Engineering and Compiler Construction, University of Ulm, Germany<br/> 
+> [homepage](http://www.uni-ulm.de/en/in/pm/staff/raschke.html)
+
+> Mike-Ming Su, M.Sc. Graduate<br/>
+> School of Computing Science, Simon Fraser University, Canada
 
 ###Affiliates###
 
-* > Antonio Cisternino, Assistant Professor<br/>
->   Computer Science Department, University of Pisa, Italy<br/>
->   <http://rotor.di.unipi.it/cisterni>
+> Antonio Cisternino, Assistant Professor<br/>
+> Computer Science Department, University of Pisa, Italy<br/>
+> <http://rotor.di.unipi.it/cisterni>
 
-* > Andreas Prinz, Professor<br/>
->   Faculty of Engineering and Science, Agder University College, Norway<br/>
->   <http://osys.grm.hia.no/people/aprinz.htm>
+> Andreas Prinz, Professor<br/>
+> Faculty of Engineering and Science, Agder University College, Norway<br/>
+> <http://osys.grm.hia.no/people/aprinz.htm>
 
-* > Elvinia Riccobene, Associate Professor<br/>
->   Dipartimento di Matematica e Informatica, DMI, Italy<br/>
->   <http://www.dmi.unict.it/~elvinia/>
+> Elvinia Riccobene, Associate Professor<br/>
+> Dipartimento di Matematica e Informatica, DMI, Italy<br/>
+> <http://www.dmi.unict.it/~elvinia/>
 
-* > Patrizia Scandurra, Ph.D. Student<br/>
->   Dipartimento di Matematica e Informatica, DMI, Italy<br/>
->   <http://www.dmi.unict.it/~scandurra/>
+> Patrizia Scandurra, Ph.D. Student<br/>
+> Dipartimento di Matematica e Informatica, DMI, Italy<br/>
+> <http://www.dmi.unict.it/~scandurra/>
 
 ###License###
 
