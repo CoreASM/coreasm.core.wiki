@@ -88,7 +88,7 @@ whose semantics is based on a minimal, imperative mathematical machine.
   [Xasm on SourceForge]: http://sourceforge.net/projects/a-s-m
 
   [Joachim Schmid's Homepage]: http://www.tydo.de/
-  [AsmL invented at Microsoft Research]: http://asml.codeplex.com/
+  [AsmL at Microsoft Research]: http://asml.codeplex.com/
   [Compiling Abstract State Machines to C++]: http://www.tydo.de/files/papers/compileASMs_full.pdf
   [Asmeta Homepage]: http://asmeta.sourceforge.net
   [Towards comprehensive tool support for Abstract State Machines: The ASM Workbench tool environment and architecture]: http://www.eecs.umich.edu/gasm/papers/workbench.html
