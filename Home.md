@@ -8,7 +8,7 @@ The CoreASM project is an Open Source project licensed under the [Academic Free 
 
 Are you interested in using CoreASM? Please try our [CoreASM update site](http://webcoreasm.informatik.uni-ulm.de/coreasm-repository/) for Eclipse or install CoreASM via the [Eclipse Marketplace](https://marketplace.eclipse.org/content/coreasm-eclipse-plugin).
 
-Are You going to build CoreASM on your own? If you need help to build CoreASM and get it running, we explain you how to setup an Eclipse based [development environment](wiki/Development Environment).
+Are you going to build CoreASM on your own? If you need help to build CoreASM and get it running, we explain you how to setup an Eclipse based [development environment](wiki/Development Environment).
 
 ### Additional Plugins
 
