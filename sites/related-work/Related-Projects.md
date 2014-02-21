@@ -40,9 +40,7 @@ ASM Workbench is a framework for the systematic development of tools
 supporting the development and analysis of Abstract State Machine
 specifications.
 
->   Giuseppe Del Castillo, [Towards comprehensive tool support for
-    Abstract State Machines: The ASM Workbench tool environment and
-    architecture][]. In: D. Hutter, W. Stephan, P. Traverso, and M.
+>   Giuseppe Del Castillo, [Towards comprehensive tool support for Abstract State Machines: The ASM Workbench tool environment and architecture][]. In: D. Hutter, W. Stephan, P. Traverso, and M.
     Ullmann, eds., Applied Formal Methods -- FM-Trends 98, Springer LNCS
     1641, 1999, 311--325.
 
@@ -93,7 +91,6 @@ whose semantics is based on a minimal, imperative mathematical machine.
   [AsmL at Microsoft Research]: http://research.microsoft.com/fse/asml/
   [Compiling Abstract State Machines to C++]: http://www.tydo.de/files/papers/compileASMs_full.pdf
   [Asmeta Homepage]: http://asmeta.sourceforge.net
-  [Towards comprehensive tool support for Abstract State Machines: The
-  ASM Workbench tool environment and architecture]: ftp://www.eecs.umich.edu/groups/gasm/workbench.pdf
+  [Towards comprehensive tool support for Abstract State Machines: The ASM Workbench tool environment and architecture]: http://www.eecs.umich.edu/gasm/papers/workbench.html
   [CoreASM Debugger]: http://www.uni-ulm.de/en/in/pm/research/projects/coreasm
   [SpecExplorer at Microsoft Research]: http://research.microsoft.com/specexplorer
