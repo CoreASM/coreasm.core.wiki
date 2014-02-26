@@ -14,4 +14,4 @@
 **About CoreASM**
 - [[FAQ | Frequently Asked Questions]]
 - [[The CoreASM Team | About CoreASM]]
-- [[Licence | About CoreASM]]
+- [[Licence | About CoreASM#wiki-license]]
