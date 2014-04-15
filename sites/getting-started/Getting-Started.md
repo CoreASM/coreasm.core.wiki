@@ -2,7 +2,7 @@
 
 Are you interested in using CoreASM? Please try our [CoreASM update site](http://webcoreasm.informatik.uni-ulm.de/coreasm-repository/) for Eclipse or install CoreASM via the [Eclipse Marketplace](https://marketplace.eclipse.org/content/coreasm-eclipse-plugin).
 
-### First Steps within CoreASM Eclipse
+### First Steps - The CoreASM Eclipse Plugin
 
 If you are new to CoreASM, we suggest using the CoreASM Eclipse as it offers a lot of assistance to the users. A quick start tutorial is offered by the [Eclipse Debugger Manual][] where you can learn how to install and use CoreASM within the Eclipse IDE.
 
