@@ -50,8 +50,8 @@ Publications
     ASM execution engine*][]. In Proc. of the 12th Int’l Workshop on
     Abstract State Machines. Paris, France. March 2005.
 
-  [Engine version 1.5 (DRAFT)]: http://coreasm.svn.sourceforge.net/viewvc/coreasm/engine-carma/trunk/doc/user_manual/CoreASM-UserManual.pdf
-  [Engine version 1.1]: http://www.coreasm.org/downloads/CoreASM-UserManual-DRAFT.pdf
+
+  [Engine version 1.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf
   [CSDe Manual]: http://www.coreasm.org/downloads/CSDe-Manual.pdf
   [CoreASM-DesignDocumentation.pdf]: http://coreasm.svn.sourceforge.net/viewvc/coreasm/engine-carma/trunk/doc/CoreASM-DesignDocumentation.pdf
   [<http://www.coreasm.org/docs/api>]: http://www.coreasm.org/docs/api
@@ -75,8 +75,6 @@ Technical Reports
 *   R. Farahbod, V. Gervasi, and U. Glässer. [*Design and Specification
     of the Core-ASM Execution Engine*][]. Technical Report
     SFU-CMPT-TR-2005-02, Simon Fraser University, February 2005.
-
-[[alternative download][]]
 
 Recent Presentations
 --------------------
