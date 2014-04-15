@@ -50,7 +50,7 @@ Publications
     Abstract State Machines. Paris, France. March 2005.
 
 
-  [Engine version 1.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf
+  [Engine version 1.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf?raw=true
   [CSDe Manual]: http://www.coreasm.org/downloads/CSDe-Manual.pdf
   [CoreASM-DesignDocumentation.pdf]: http://coreasm.svn.sourceforge.net/viewvc/coreasm/engine-carma/trunk/doc/CoreASM-DesignDocumentation.pdf
   [<http://www.coreasm.org/docs/api>]: http://www.coreasm.org/docs/api
