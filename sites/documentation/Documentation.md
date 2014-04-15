@@ -1,6 +1,5 @@
 * CoreASM Language User Manuals
 >[Engine version 1.5 (DRAFT)][]<br/>
->[Engine version 1.1][]
 
 -   **Control State Diagram editor**
 
