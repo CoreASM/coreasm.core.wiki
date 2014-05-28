@@ -26,14 +26,14 @@ The latest version of CoreASM Java API documentation is available here:
 
 Publications
 ------------
+*   M. Dausend, M. Stegmaier, and A. Raschke. [Debugging Abstract State Machine Specifications: An Extension of CoreASM][], In:  An Extension of CoreASM Proceedings of the Posters & Tool demos Session, iFM 2012 & ABZ 2012, Pisa, Italy, 2012.
 
 *   R. Farahbod and U. Glässer. The CoreASM Modeling Framework.
-    Software: Practice and Experience (Accepted). 2010.
+    Software: Practice and Experience. 2010.
 
 *   M. Altenhofen and R. Farahbod. [Bârun: A Scripting Language for
     CoreASM][]. In: Proceedings of the 2nd International Conference on
-    Abstract State Machines, Alloy, B and Z (ABZ 2010). Orford, Canada.
-    February 2010.
+    Abstract State Machines, Alloy, B and Z (ABZ 2010). Orford, Canada, 2010.
 
 *   R. Farahbod, V. Gervasi, U. Glässer, and G. Ma. CoreASM Plug-in
     Architecture. In J.-R. Abrial and U. Glässer (editors), Rigorous
@@ -52,7 +52,6 @@ Publications
 *   R. Farahbod, V. Gervasi, and U. Glässer. [*CoreASM: An extensible
     ASM execution engine*][]. In Proc. of the 12th Int’l Workshop on
     Abstract State Machines. Paris, France. March 2005.
-
 
   [Engine version 1.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf?raw=true
   [Eclipse Debugger Manual]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.eclipse/rsc/doc/CoreASM_Eclipse_Debugger_Manual.pdf?raw=true
@@ -107,7 +106,7 @@ Theses
     Aggregation and extensibility in coreasm*][]. Master's thesis,
     School of Computing Science, Simon Fraser University, April 2006.
     [[alternative download][2]]
-
+  [Debugging Abstract State Machine Specifications: An Extension of CoreASM]:http://fmt.isti.cnr.it/~mtbeek/ifm-abz-posters-tools.pdf
   [Design and Specification of the CoreASM Execution Engine and Plugins:
   Engine Version 1.1]: http://www.coreasm.org/publications/CoreASM-TR-1.1-draft.pdf
   [*Design and Specification of the CoreASM Execution Engine, Part 1:
