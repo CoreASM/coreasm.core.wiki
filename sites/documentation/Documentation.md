@@ -75,7 +75,7 @@ Technical Reports
     of the Core-ASM Execution Engine*][]. Technical Report
     SFU-CMPT-TR-2005-02, Simon Fraser University, February 2005.
 
-Recent Presentations
+Presentations
 --------------------
 
 -   R. Farahbod. High-level Design and Validation of Distributed System
