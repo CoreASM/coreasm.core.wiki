@@ -3,7 +3,7 @@
 
 -   **Control State Diagram editor**
 
->   *CSDe Eclipse Plugin*
+>   *CSDe Eclipse Plugin* _(this version is outdated and requires Eclipse Europe and CoreASM v0.4.5)_
 >   Full instructions for installing the CSDe Eclipse plugin using the
     update site are contained within the [CSDe Manual][]. The manual
     also contains directions on how to use CSDe.
