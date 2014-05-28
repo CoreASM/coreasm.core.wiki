@@ -56,7 +56,7 @@ Publications
   [Engine version 1.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf?raw=true
   [Eclipse Debugger Manual]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.eclipse/rsc/doc/CoreASM_Eclipse_Debugger_Manual.pdf?raw=true
   [CSDe Manual]: http://www.coreasm.org/downloads/CSDe-Manual.pdf
-  [CoreASM-DesignDocumentation]: http://coreasm.svn.sourceforge.net/viewvc/coreasm/engine-carma/trunk/doc/CoreASM-DesignDocumentation.pdf
+  [CoreASM-DesignDocumentation]: http://sourceforge.net/p/coreasm/code/HEAD/tree/engine-carma/trunk/doc/CoreASM-DesignDocumentation.pdf?format=raw
   [<http://www.coreasm.org/docs/api>]: http://www.coreasm.org/docs/api
   [Bârun: A Scripting Language for CoreASM]: http://www.coreasm.org/downloads/Baarun-ABZ2010.pdf
   [CoreASM: an Extensible ASM Execution Engine]: http://www.coreasm.org/publications/CoreASM-FI-06.pdf
