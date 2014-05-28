@@ -1,6 +1,8 @@
 **CoreASM Language User Manuals**
 >[Engine version 1.5 (DRAFT)][]<br/>
+
 - **Eclipse Debugger Manual**
+
 >The Eclipse UI for CoreASM provides a debugger. It has been developed by Michael Stegmaier and was presented at ABZ'2012 Conference in Pisa. The manual gives a general introduction into CoreASM Eclipse and describes some use cases of debugging CoreASM specifications [Eclipse Debugger Manual][].
 
 -   **Control State Diagram editor**
