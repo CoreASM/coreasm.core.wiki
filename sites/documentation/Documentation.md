@@ -65,19 +65,11 @@ Publications
 Technical Reports
 -----------------
 
-*   R. Farahbod, V. Gervasi, U. Glässer, G. Ma, and M. Memon. [Design
-    and Specification of the CoreASM Execution Engine and Plugins:
-    Engine Version 1.1][]. (DRAFT) Technical Report in preparation.
+*   R. Farahbod, V. Gervasi, U. Glässer, G. Ma, and M. Memon. [Design and Specification of the CoreASM Execution Engine and Plugins: Engine Version 1.1][]. (DRAFT) Technical Report in preparation.
 
-*   R. Farahbod, V. Gervasi, U. Glässer, and M. Memon. [*Design and
-    Specification of the CoreASM Execution Engine, Part 1: the
-    Kernel*][]. Technical Report SFU-CMPT-TR-2006-09, Simon Fraser
-    University, May 2006. [[alternative download][*Design and
-    Specification of the CoreASM Execution Engine, Part 1: the Kernel*]]
+*   R. Farahbod, V. Gervasi, U. Glässer, and M. Memon. [*Design and Specification of the CoreASM Execution Engine, Part 1: the Kernel*][]. Technical Report SFU-CMPT-TR-2006-09, Simon Fraser University, May 2006. [[alternative download][*Design and Specification of the CoreASM Execution Engine, Part 1: the Kernel*]]
 
-*   R. Farahbod, V. Gervasi, and U. Glässer. [*Design and Specification
-    of the Core-ASM Execution Engine*][]. Technical Report
-    SFU-CMPT-TR-2005-02, Simon Fraser University, February 2005.
+*   R. Farahbod, V. Gervasi, and U. Glässer. [*Design and Specification of the Core-ASM Execution Engine*][]. Technical Report SFU-CMPT-TR-2005-02, Simon Fraser University, February 2005.
 
 Presentations
 --------------------
@@ -102,24 +94,17 @@ Theses
     Distributed Abstract State Machines Using SPIN][]. Master's thesis,
     School of Computing Science, Simon Fraser University, May 2007.
     [[alternative download][1]]
--   Mashaal Anwar Memon. [*Specification language design concepts:
-    Aggregation and extensibility in coreasm*][]. Master's thesis,
-    School of Computing Science, Simon Fraser University, April 2006.
+-   Mashaal Anwar Memon. [*Specification language design concepts: Aggregation and extensibility in coreasm*][]. Master's thesis, School of Computing Science, Simon Fraser University, April 2006.
     [[alternative download][2]]
   [Debugging Abstract State Machine Specifications: An Extension of CoreASM]:http://fmt.isti.cnr.it/~mtbeek/ifm-abz-posters-tools.pdf
-  [Design and Specification of the CoreASM Execution Engine and Plugins:
-  Engine Version 1.1]: http://www.coreasm.org/publications/CoreASM-TR-1.1-draft.pdf
-  [*Design and Specification of the CoreASM Execution Engine, Part 1:
-  the Kernel*]: http://www.coreasm.org/publications/CoreASM-TR-2006-09.pdf
+  [Design and Specification of the CoreASM Execution Engine and Plugins: Engine Version 1.1]: http://www.coreasm.org/publications/CoreASM-TR-1.1-draft.pdf
+  [*Design and Specification of the CoreASM Execution Engine, Part 1: the Kernel*]: http://www.coreasm.org/publications/CoreASM-TR-2006-09.pdf
   [*Design and Specification of the Core-ASM Execution Engine*]: ftp://fas.sfu.ca/pub/cs/TR/2005/CMPT2005-02.pdf
-  [[alternative download]: http://www.coreasm.org/publications/CMPT2005-02.pd
+  [[alternative download]: http://www.coreasm.org/publications/CMPT2005-02.pdf
   [Introduction to the CoreASM Engine]: http://www.coreasm.org/downloads/CoreASM-Lipari-2007-Part1.pdf
   [Extensibility and Applications]: http://www.coreasm.org/downloads/CoreASM-Lipari-2007-Part2.pdf
-  [CoreASM: An Extensible Modeling Framework & Tool Environment for
-  High-level Design and Analysis of Distributed Systems]: http://roozbeh.ca/downloads/RoozbehFarahbod-PhDThesis.pdf
-  [Model Checking Support for CoreASM: Model Checking Distributed
-  Abstract State Machines Using SPIN]: ftp://fas.sfu.ca/pub/cs/theses/2007/GeorgeZiShengMaMSc.pdf
+  [CoreASM: An Extensible Modeling Framework & Tool Environment for High-level Design and Analysis of Distributed Systems]: http://roozbeh.ca/downloads/RoozbehFarahbod-PhDThesis.pdf
+  [Model Checking Support for CoreASM: Model Checking Distributed Abstract State Machines Using SPIN]: ftp://fas.sfu.ca/pub/cs/theses/2007/GeorgeZiShengMaMSc.pdf
   [1]: http://www.coreasm.org/publications/GeorgeZiShengMaMSc.pdf
-  [*Specification language design concepts: Aggregation and
-  extensibility in coreasm*]: ftp://fas.sfu.ca/pub/cs/TH/2006/MashaalAnwarMemonMSc.pdf
+  [*Specification language design concepts: Aggregation and extensibility in coreasm*]: ftp://fas.sfu.ca/pub/cs/TH/2006/MashaalAnwarMemonMSc.pdf
   [2]: http://www.coreasm.org/publications/MashaalAnwarMemonMSc.pdf
