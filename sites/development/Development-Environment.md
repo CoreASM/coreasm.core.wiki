@@ -7,7 +7,7 @@ First, the Eclipse plugins Marketplace, maven (for building CoreASM), and git (f
 1. start Eclipse and open the "Help"-menu inside Eclipse
 
 [Eclipse Juno 4.2.2 classic]:http://www.eclipse.org/downloads/packages/eclipse-classic-422/junosr2
-[Eclipse Kepler 4.3.2 classic]:https://www.eclipse.org/downloads/packages/release/Kepler/SR2
+[Eclipse Kepler 4.3.2 classic]:https://www.eclipse.org/downloads/packages/eclipse-standard-432/keplersr2
 
 #### Installing the Marketplace
 The Eclipse Marketplace Client offers some more comfort to find and install additional third party components for Eclipse. We will install it to ease the installation of further components.
