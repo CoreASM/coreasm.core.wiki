@@ -109,21 +109,21 @@ derived isMaster(m) = (index(m) = 0)
 
 rule InitialState = {
    forall i in [0..(N-1)] do
-   extend Agents with m do
-      program(m) := @Machine
-      index(m) := i
-      hasMessage(m) := false
-      choose s in {ACTIVE, PASSIVE} do
-         state(m) := s
-      if i = 0 then {
-         hasToken(m) := true
-         colorM(m) := WHITE
+      extend Agents with m do {
+         program(m) := @Machine
+         index(m) := i
+         hasMessage(m) := false
+         choose s in {ACTIVE, PASSIVE} do
+            state(m) := s
+         if i = 0 then {
+            hasToken(m) := true
+            colorM(m) := WHITE
+         }
+         else {
+            hasToken(m) := false
+            colorM(m) := BLACK
+         }
       }
-      else {
-         hasToken(m) := false
-         colorM(m) := BLACK
-      }
-
    colorT := BLACK
    program(self) := undef
 }
