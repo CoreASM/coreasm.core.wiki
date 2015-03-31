@@ -10,6 +10,7 @@
 - [[Documentation]]
 - [[CoreASM Development | Development Environment]]
 - [Issue Tracker](../../coreasm.core/issues)
+- [[Compiler Information | compiler]]
 
 **About CoreASM**
 - [[FAQ | Frequently Asked Questions]]
