@@ -43,38 +43,6 @@ specific classes can be found in the javadoc comments.
 Package overview:
 
 ![Package structure](images/compiler-structure.png)
-
-src---CompilerRuntime  
-    |  
-    |--compiler  
-      |  
-      |--codefragment  
-      |  
-      |--components  
-      | |  
-      | |--backend  
-      | |  
-      | |--classlibrary  
-      | |  
-      | |--commandline  
-      | |  
-      | |--logging  
-      | |  
-      | |--mainprogram  
-      | |  
-      | |--pluginloader  
-      | |  
-      | |--preprocessor  
-      | |  
-      | |--variablemanager  
-      |  
-      |--exception  
-      |  
-      |--interfaces  
-      |  
-      |--paths  
-      |  
-      |--plugins  
   
  * CompilerRuntime
 
@@ -143,22 +111,12 @@ The compilation will result in a bunch of source files (which will usually be co
 These source files also adhere to a certain structure.
 The default structure is:
 
-root---Main.java               | main entry point
-     |
-     |--CompilerRuntime        | runtime files
-     |
-     |--plugins
-     | |
-     | |--dynamic              | dynamic (that is, specification specific) plugin files
-     | | |
-     | | |--...
-     | |
-     | |--static               | static plugin files (included in every specification using this plugin)
-     | | |
-     | | |--...
-     | 
-     |--Rules                  | Specification rules
+![Project structure](images/compiler-generated-structure.png)
 
+Where Main.java is the main entry point, CompilerRuntime contains the runtime files and Rules the
+rules of the specification. The plugins package contains the subpackages dynamic (for specification
+dependent files) and static (which contains all files specific only to the plugin). 
+  
 To allow for more customizability, the programs structure is configured using a path object.
 
 * plugins
@@ -166,17 +124,14 @@ To allow for more customizability, the programs structure is configured using a 
 Contains the implementation of different compiler plugins.
 The structure of the packages inside a plugin package is:
 
-pkg---<PluginName>.java
-    |
-    |--code
-    | |
-    | |--bcode    different code providers
-    | |--ucode
-    | |--lcode
-    | ...
-    |
-    |--include    plugin specific, static includes
-
+pkg---<PluginName>.java  
+    |--code  
+    | |--bcode    different code providers  
+    | |--ucode  
+    | |--lcode  
+    | ...   
+    |--include    plugin specific, static includes  
+  
  * components
 
  As mentioned above, the components package contains different components of the compiler.
