@@ -42,6 +42,8 @@ specific classes can be found in the javadoc comments.
 
 Package overview:
 
+![Package structure](images/compiler-structure.png)
+
 src---CompilerRuntime  
     |  
     |--compiler  
