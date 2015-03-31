@@ -124,14 +124,13 @@ To allow for more customizability, the programs structure is configured using a 
 Contains the implementation of different compiler plugins.
 The structure of the packages inside a plugin package is:
 
-pkg---<PluginName>.java  
-    |--code  
-    | |--bcode    different code providers  
-    | |--ucode  
-    | |--lcode  
-    | ...   
-    |--include    plugin specific, static includes  
-  
+[Plugin structure](images/compiler-kernel-plugin.png)
+
+Where the code subpackage contains the different code providers, the include package
+may contain additional includes and the preprocessor package preprocessor logic.
+Note though that the plugin structure is actually optional, but using this layout is
+recommended.
+
  * components
 
  As mentioned above, the components package contains different components of the compiler.
