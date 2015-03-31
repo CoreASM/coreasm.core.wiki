@@ -124,7 +124,7 @@ To allow for more customizability, the programs structure is configured using a 
 Contains the implementation of different compiler plugins.
 The structure of the packages inside a plugin package is:
 
-[Plugin structure](images/compiler-kernel-plugin.png)
+![Plugin structure](images/compiler-kernel-plugin.png)
 
 Where the code subpackage contains the different code providers, the include package
 may contain additional includes and the preprocessor package preprocessor logic.
