@@ -42,7 +42,7 @@ specific classes can be found in the javadoc comments.
 
 Package overview:
 
-![Package structure](https://coreasm.github.com/images/compiler-structure.png)
+![Package structure](images/compiler-structure.png)
 
 src---CompilerRuntime  
     |  
