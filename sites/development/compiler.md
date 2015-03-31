@@ -42,38 +42,38 @@ specific classes can be found in the javadoc comments.
 
 Package overview:
 
-src---CompilerRuntime
-    |
-    |--compiler
-      |
-      |--codefragment
-      |
-      |--components
-      | |
-      | |--backend
-      | |
-      | |--classlibrary
-      | |
-      | |--commandline
-      | |
-      | |--logging
-      | |
-      | |--mainprogram
-      | |
-      | |--pluginloader
-      | |
-      | |--preprocessor
-      | |
-      | |--variablemanager
-      |
-      |--exception
-      |
-      |--interfaces
-      |
-      |--paths
-      |
-      |--plugins
-
+src---CompilerRuntime  
+    |  
+    |--compiler  
+      |  
+      |--codefragment  
+      |  
+      |--components  
+      | |  
+      | |--backend  
+      | |  
+      | |--classlibrary  
+      | |  
+      | |--commandline  
+      | |  
+      | |--logging  
+      | |  
+      | |--mainprogram  
+      | |  
+      | |--pluginloader  
+      | |  
+      | |--preprocessor  
+      | |  
+      | |--variablemanager  
+      |  
+      |--exception  
+      |  
+      |--interfaces  
+      |  
+      |--paths  
+      |  
+      |--plugins  
+  
  * CompilerRuntime
 
 The compiler uses several classes for each specification, regardless of the contents.
