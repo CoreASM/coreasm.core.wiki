@@ -26,6 +26,8 @@ The latest version of CoreASM Java API documentation is available here:
 
 Publications
 ------------
+* M. Dausend & A. Raschke. Y. Ait Ameur, & K.-D. Schewe (Eds.) [Introducing Aspect–Oriented Specification for Abstract State Machines][] Abstract State Machines, Alloy, B, TLA, VDM, and Z, Springer, 2014, 8477, pages 174-187.
+
 *   M. Dausend, M. Stegmaier, and A. Raschke. [Debugging Abstract State Machine Specifications: An Extension of CoreASM][], In:  An Extension of CoreASM Proceedings of the Posters & Tool demos Session, iFM 2012 & ABZ 2012, Pisa, Italy, 2012.
 
 *   R. Farahbod and U. Glässer. The CoreASM Modeling Framework.
@@ -38,12 +40,12 @@ Publications
 *   R. Farahbod, V. Gervasi, U. Glässer, and G. Ma. CoreASM Plug-in
     Architecture. In J.-R. Abrial and U. Glässer (editors), Rigorous
     Methods for Software Construction and Analysis. Springer LNCS
-    Festschrift volume 5115. Springer 2009., pages 147-169.
+    Festschrift volume 5115, Springer, 2009, pages 147-169.
 
 *   V. Gervasi and R. Farahbod. JASMine: Accessing Java Code from
     CoreASM. In J.-R. Abrial and U. Glässer (editors), Rigorous Methods
     for Software Construction and Analysis. Springer LNCS Festschrift
-    volume 5115. Springer 2009., pages 147-169.
+    volume 5115, Springer, 2009, pages 170-186.
 
 *   R. Farahbod, V. Gervasi, and U. Glässer. [CoreASM: an Extensible ASM
     Execution Engine][]. *Fundamenta Informaticae*. Vol. 77. No. 1-2.
@@ -96,6 +98,8 @@ Theses
     [[alternative download][1]]
 -   Mashaal Anwar Memon. [*Specification language design concepts: Aggregation and extensibility in coreasm*][]. Master's thesis, School of Computing Science, Simon Fraser University, April 2006.
     [[alternative download][2]]
+
+  [Introducing Aspect–Oriented Specification for Abstract State Machines]:http://link.springer.com/chapter/10.1007%2F978-3-662-43652-3_15#
   [Debugging Abstract State Machine Specifications: An Extension of CoreASM]:http://fmt.isti.cnr.it/~mtbeek/ifm-abz-posters-tools.pdf
   [Design and Specification of the CoreASM Execution Engine and Plugins: Engine Version 1.1]: http://www.coreasm.org/publications/CoreASM-TR-1.1-draft.pdf
   [*Design and Specification of the CoreASM Execution Engine, Part 1: the Kernel*]: http://www.coreasm.org/publications/CoreASM-TR-2006-09.pdf
