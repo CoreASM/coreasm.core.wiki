@@ -37,13 +37,13 @@ Publications
     CoreASM][]. In: Proceedings of the 2nd International Conference on
     Abstract State Machines, Alloy, B and Z (ABZ 2010). Orford, Canada, 2010.
 
-*   R. Farahbod, V. Gervasi, U. Glässer, and G. Ma. CoreASM Plug-in
-    Architecture. In J.-R. Abrial and U. Glässer (editors), Rigorous
+*   R. Farahbod, V. Gervasi, U. Glässer, and G. Ma. [CoreASM Plug-in
+    Architecture]. In J.-R. Abrial and U. Glässer (editors), Rigorous
     Methods for Software Construction and Analysis. Springer LNCS
     Festschrift volume 5115, Springer, 2009, pages 147-169.
 
-*   V. Gervasi and R. Farahbod. JASMine: Accessing Java Code from
-    CoreASM. In J.-R. Abrial and U. Glässer (editors), Rigorous Methods
+*   V. Gervasi and R. Farahbod. [JASMine: Accessing Java Code from
+    CoreASM][]. In J.-R. Abrial and U. Glässer (editors), Rigorous Methods
     for Software Construction and Analysis. Springer LNCS Festschrift
     volume 5115, Springer, 2009, pages 170-186.
 
@@ -104,9 +104,12 @@ Theses
   [Design and Specification of the CoreASM Execution Engine and Plugins: Engine Version 1.1]: http://www.coreasm.org/publications/CoreASM-TR-1.1-draft.pdf
   [*Design and Specification of the CoreASM Execution Engine, Part 1: the Kernel*]: http://www.coreasm.org/publications/CoreASM-TR-2006-09.pdf
   [*Design and Specification of the Core-ASM Execution Engine*]: ftp://fas.sfu.ca/pub/cs/TR/2005/CMPT2005-02.pdf
+  
   [[alternative download]: http://www.coreasm.org/publications/CMPT2005-02.pdf
   [Introduction to the CoreASM Engine]: http://www.coreasm.org/downloads/CoreASM-Lipari-2007-Part1.pdf
   [Extensibility and Applications]: http://www.coreasm.org/downloads/CoreASM-Lipari-2007-Part2.pdf
+  [JASMine: Accessing Java Code from CoreASM]:http://link.springer.com/chapter/10.1007/978-3-642-11447-2_11
+  [CoreASM Plug-in Architecture]:http://link.springer.com/chapter/10.1007/978-3-642-11447-2_10  
   [CoreASM: An Extensible Modeling Framework & Tool Environment for High-level Design and Analysis of Distributed Systems]: http://roozbeh.ca/downloads/RoozbehFarahbod-PhDThesis.pdf
   [Model Checking Support for CoreASM: Model Checking Distributed Abstract State Machines Using SPIN]: ftp://fas.sfu.ca/pub/cs/theses/2007/GeorgeZiShengMaMSc.pdf
   [1]: http://www.coreasm.org/publications/GeorgeZiShengMaMSc.pdf
