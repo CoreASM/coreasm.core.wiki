@@ -22,3 +22,4 @@ Are you going to build CoreASM on your own? If you need help to build CoreASM an
 * Math Plugin
 * Observer Plugin
 * Signals Plugin
+* Univeral Control Plugin
