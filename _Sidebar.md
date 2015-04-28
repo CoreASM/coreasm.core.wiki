@@ -9,6 +9,7 @@
 **For Developers**
 - [[Documentation]]
 - [[CoreASM Development | Development Environment]]
+- [[Plugins]]
 - [Issue Tracker](../../coreasm.core/issues)
 - [[Compiler Information | compiler]]
 
