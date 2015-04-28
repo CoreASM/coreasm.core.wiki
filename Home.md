@@ -12,9 +12,13 @@ Are you going to build CoreASM on your own? If you need help to build CoreASM an
 
 ### Additional Plugins
 
+* Aspect Plugin
+* Assertions Plugin
+* Ast2Spec Plugin
 * Bârun Plugin
-* JASMine Plugin
-* Observer Plugin
-* Math Plugin
-* Signals Plugin
 * Graph Plugin
+* JASMine Plugin
+* Jung2 Plugin
+* Math Plugin
+* Observer Plugin
+* Signals Plugin
