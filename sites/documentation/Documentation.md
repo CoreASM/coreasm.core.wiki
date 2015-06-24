@@ -55,7 +55,7 @@ Publications
     ASM execution engine*][]. In Proc. of the 12th Int’l Workshop on
     Abstract State Machines. Paris, France. March 2005.
 
-  [Engine version 1.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf?raw=true
+  [Engine version 1.6.5 (DRAFT)]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.engine/rsc/doc/user_manual/CoreASM-UserManual.pdf?raw=true
   [Eclipse Debugger Manual]:https://github.com/CoreASM/coreasm.core/blob/master/org.coreasm.eclipse/rsc/doc/CoreASM_Eclipse_Debugger_Manual.pdf?raw=true
   [CSDe Manual]: http://www.coreasm.org/downloads/CSDe-Manual.pdf
   [CoreASM-DesignDocumentation]: http://sourceforge.net/p/coreasm/code/HEAD/tree/engine-carma/trunk/doc/CoreASM-DesignDocumentation.pdf?format=raw
