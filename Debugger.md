@@ -1,9 +1,11 @@
 Architecture and Implementation
 -------------------------------
 Architecture and implementation of our debugging component are based on the Eclipse Debug Project ([EDP](http://www.eclipse.org/eclipse/debug/index.php)) as it provides the Eclipse Debugging Framework (cf. Fig. 1) as a basis for user defined integrated Eclipse debuggers. The Control API of CoreASM provides information about the current status of the interpreter [Farahbod, Gervasi et al. 2004].
+
 ![Fig. 1 The Eclipse Debug Model](images/EclipseDebugModel.png)
 
 Although CoreASM offers a plugin interface, we decided to implement our debugger as a direct extension of CoreASM for Eclipse. A direct implementation facilitates access to the interpreter, its control, and allows for seamlessly extending the user interface of CoreASM. Necessary adaptions of the CoreASM project mainly affect the plugin.xml file. The classes implementing the corresponding model for our CoreASM debugger are shown in Fig. 2.
+
 ![Fig. 2 The CoreASM implementation of the Eclipse Debug Model](images/CoreASM-ASMDebugModel.png)
 
 We prepare the conceptual basis for the implementation of the debugger through the transfer of concepts of the debugging of imperative programs to concepts of debugging of ASM specifications. Therefore, we characterize the following debugging concepts in terms of ASM: a debugging step, a line breakpoint, a watchpoint, a method breakpoint, a watch expression, and modification of data.
