@@ -11,6 +11,7 @@
 - [[CoreASM Development | Development Environment]]
 - [[Plugins]]
 - [Issue Tracker](../../coreasm.core/issues)
+- [[Debugger]]
 - [[Compiler Information | compiler]]
 
 **About CoreASM**
