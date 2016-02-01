@@ -37,7 +37,8 @@ First, visit http://git-scm.com/ and install the current version of git (or use 
 1. From the menu choose "File" > "Import"
 1. select "Git" > "Projects from git" and press the "Next"-button
 1. select "clone URI" and press the "Next"-button again
-1. type "https://github.com/CoreASM/coreasm.core.git" into the field "URI" and press the "Next"-button twice
+1. type "https://github.com/CoreASM/coreasm.core.git" into the field "URI" and press the "Next"-button
+1. select only the "master"-branch and press again the "Next"-button
 1. choose a destination directory for the CoreASM sources and press "Next" again
 1. select "Import as general project" and press the "Finish"-button
 Now, a new project coreasm.core is visible in the Eclipse Package-Explorer. Next, we want to import our local CoreASM sources as separate Maven-Projects.
@@ -45,6 +46,7 @@ Now, a new project coreasm.core is visible in the Eclipse Package-Explorer. Next
 1. select "Maven" > "Existing Maven projects" and press the "Next"-button
 1. confirm the found CoreASM projects to be imported by pressing the "Next"-Button
 1. confirm the "Setup Maven plugin connectors"-dialog by pressing this and the "Finish"-button of the next dialog
+1. the Tycho installer will appear. You have to follow the instructions on the screen. 
 1. when the warning appears that you are installing unsigned content, you have to press the "Okay"-button to continue
 1. last, restart Eclipse
 Now, you have successfully imported the sources of CoreASM into Eclipse as Maven projects via git. If you like, you can delete the coreasm.core project (which appeared after the git import), but do not delete its file content on the hard disc!
